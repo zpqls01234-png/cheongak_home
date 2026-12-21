@@ -1,6 +1,21 @@
 [
   {
     "id": "apt0",
+    "name": "장안 솔렌시아 아파트",
+    "location": "",
+    "region": "서울",
+    "supplyCount": "",
+    "recruitDate": "20261231",
+    "recruitEndDate": "20270106",
+    "winnerDate": "20270112",
+    "moveInDate": "",
+    "constructor": "솔렌시아종합건설 주식회사",
+    "status": "예정",
+    "type59": null,
+    "type84": null
+  },
+  {
+    "id": "apt1",
     "name": "수원당수지구 B-3블록 공공분양주택",
     "location": "",
     "region": "경기",
@@ -15,7 +30,7 @@
     "type84": null
   },
   {
-    "id": "apt1",
+    "id": "apt2",
     "name": "지웰 엘리움 양주 덕계역(2회차)",
     "location": "",
     "region": "경기",
@@ -30,7 +45,7 @@
     "type84": null
   },
   {
-    "id": "apt2",
+    "id": "apt3",
     "name": "엘리프 진주",
     "location": "",
     "region": "경남",
@@ -45,7 +60,7 @@
     "type84": null
   },
   {
-    "id": "apt3",
+    "id": "apt4",
     "name": "영종에테르자이르네",
     "location": "",
     "region": "인천",
@@ -60,7 +75,7 @@
     "type84": null
   },
   {
-    "id": "apt4",
+    "id": "apt5",
     "name": "괴정역 푸르지오 더 센트럴",
     "location": "",
     "region": "부산",
@@ -75,7 +90,7 @@
     "type84": null
   },
   {
-    "id": "apt5",
+    "id": "apt6",
     "name": "검단 서해그랑블 라비에",
     "location": "",
     "region": "인천",
@@ -90,7 +105,7 @@
     "type84": null
   },
   {
-    "id": "apt6",
+    "id": "apt7",
     "name": "에르노 클래식 청주",
     "location": "",
     "region": "충북",
@@ -105,7 +120,7 @@
     "type84": null
   },
   {
-    "id": "apt7",
+    "id": "apt8",
     "name": "힐스테이트 고덕엘리스트 A35BL",
     "location": "",
     "region": "경기",
@@ -120,7 +135,7 @@
     "type84": null
   },
   {
-    "id": "apt8",
+    "id": "apt9",
     "name": "힐스테이트 고덕엘리스트 A34BL",
     "location": "",
     "region": "경기",
@@ -135,7 +150,7 @@
     "type84": null
   },
   {
-    "id": "apt9",
+    "id": "apt10",
     "name": "힐스테이트 고덕엘리스트 A31BL",
     "location": "",
     "region": "경기",
@@ -150,7 +165,7 @@
     "type84": null
   },
   {
-    "id": "apt10",
+    "id": "apt11",
     "name": "대전도안 라온프라이빗",
     "location": "",
     "region": "대전",
@@ -165,7 +180,7 @@
     "type84": null
   },
   {
-    "id": "apt11",
+    "id": "apt12",
     "name": "영등 해모로 에클라임",
     "location": "",
     "region": "전북",
@@ -175,12 +190,12 @@
     "winnerDate": "20261230",
     "moveInDate": "",
     "constructor": "(주)에이치제이중공업 건설부문",
-    "status": "예정",
+    "status": "진행중",
     "type59": null,
     "type84": null
   },
   {
-    "id": "apt12",
+    "id": "apt13",
     "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
     "location": "",
     "region": "경기",
@@ -190,12 +205,12 @@
     "winnerDate": "20270115",
     "moveInDate": "",
     "constructor": "(주)서희건설, 지평토건(주), (주)삼전건설",
-    "status": "예정",
+    "status": "진행중",
     "type59": null,
     "type84": null
   },
   {
-    "id": "apt13",
+    "id": "apt14",
     "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
     "location": "",
     "region": "경기",
@@ -205,12 +220,12 @@
     "winnerDate": "20261229",
     "moveInDate": "",
     "constructor": "에이치엘디앤아이한라 주식회사",
-    "status": "예정",
+    "status": "진행중",
     "type59": null,
     "type84": null
   },
   {
-    "id": "apt14",
+    "id": "apt15",
     "name": "힐스테이트 울산역리버포레",
     "location": "",
     "region": "울산",
@@ -220,12 +235,12 @@
     "winnerDate": "20261230",
     "moveInDate": "",
     "constructor": "현대엔지니어링(주)",
-    "status": "예정",
+    "status": "진행중",
     "type59": null,
     "type84": null
   },
   {
-    "id": "apt15",
+    "id": "apt16",
     "name": "e편한세상 센텀 리버루체",
     "location": "",
     "region": "부산",
@@ -235,12 +250,12 @@
     "winnerDate": "20261230",
     "moveInDate": "",
     "constructor": "디엘이앤씨(주)",
-    "status": "예정",
+    "status": "진행중",
     "type59": null,
     "type84": null
   },
   {
-    "id": "apt16",
+    "id": "apt17",
     "name": "남한산성입구역 한신더휴 아르크엘",
     "location": "",
     "region": "경기",
@@ -250,12 +265,12 @@
     "winnerDate": "20261231",
     "moveInDate": "",
     "constructor": "한신공영(주)",
-    "status": "예정",
+    "status": "진행중",
     "type59": null,
     "type84": null
   },
   {
-    "id": "apt17",
+    "id": "apt18",
     "name": "대신 해모로 클래시움",
     "location": "",
     "region": "부산",
@@ -265,12 +280,12 @@
     "winnerDate": "20261230",
     "moveInDate": "",
     "constructor": "(주)에이치제이중공업 건설부문",
-    "status": "예정",
+    "status": "진행중",
     "type59": null,
     "type84": null
   },
   {
-    "id": "apt18",
+    "id": "apt19",
     "name": "양정엘리온",
     "location": "",
     "region": "부산",
@@ -280,12 +295,12 @@
     "winnerDate": "20261231",
     "moveInDate": "",
     "constructor": "(주)온라이프건설",
-    "status": "예정",
+    "status": "진행중",
     "type59": null,
     "type84": null
   },
   {
-    "id": "apt19",
+    "id": "apt20",
     "name": "더루나스535",
     "location": "",
     "region": "광주",
@@ -295,12 +310,12 @@
     "winnerDate": "20261230",
     "moveInDate": "",
     "constructor": "에스지씨이앤씨 주식회사",
-    "status": "예정",
+    "status": "진행중",
     "type59": null,
     "type84": null
   },
   {
-    "id": "apt20",
+    "id": "apt21",
     "name": "의정부법조타운지구 S1블록 공공분양주택",
     "location": "",
     "region": "경기",
@@ -315,7 +330,7 @@
     "type84": null
   },
   {
-    "id": "apt21",
+    "id": "apt22",
     "name": "의정부법조타운지구 S3블록 공공분양주택",
     "location": "",
     "region": "경기",
@@ -330,7 +345,7 @@
     "type84": null
   },
   {
-    "id": "apt22",
+    "id": "apt23",
     "name": "용인반도체클러스터 라온프라이빗 파크원",
     "location": "",
     "region": "경기",
@@ -345,7 +360,7 @@
     "type84": null
   },
   {
-    "id": "apt23",
+    "id": "apt24",
     "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
     "location": "",
     "region": "경기",
@@ -360,7 +375,7 @@
     "type84": null
   },
   {
-    "id": "apt24",
+    "id": "apt25",
     "name": "서초 롯데캐슬 아트팰리스",
     "location": "",
     "region": "서울",
@@ -375,7 +390,7 @@
     "type84": null
   },
   {
-    "id": "apt25",
+    "id": "apt26",
     "name": "의왕역 한신더휴(조합원 취소분)",
     "location": "",
     "region": "경기",
@@ -390,7 +405,7 @@
     "type84": null
   },
   {
-    "id": "apt26",
+    "id": "apt27",
     "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
     "location": "",
     "region": "경기",
@@ -405,7 +420,7 @@
     "type84": null
   },
   {
-    "id": "apt27",
+    "id": "apt28",
     "name": "경북도청 푸르지오 퍼스티온",
     "location": "",
     "region": "경북",
@@ -420,7 +435,7 @@
     "type84": null
   },
   {
-    "id": "apt28",
+    "id": "apt29",
     "name": "트리븐 가흥",
     "location": "",
     "region": "경북",
@@ -435,7 +450,7 @@
     "type84": null
   },
   {
-    "id": "apt29",
+    "id": "apt30",
     "name": "일광 THE S",
     "location": "",
     "region": "부산",
@@ -450,7 +465,7 @@
     "type84": null
   },
   {
-    "id": "apt30",
+    "id": "apt31",
     "name": "송도 대광로제비앙 모아엘가",
     "location": "",
     "region": "인천",
@@ -465,7 +480,7 @@
     "type84": null
   },
   {
-    "id": "apt31",
+    "id": "apt32",
     "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L11블록, 꽃나루마을 28단지)",
     "location": "",
     "region": "세종",
@@ -480,7 +495,7 @@
     "type84": null
   },
   {
-    "id": "apt32",
+    "id": "apt33",
     "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지)",
     "location": "",
     "region": "세종",
@@ -495,7 +510,7 @@
     "type84": null
   },
   {
-    "id": "apt33",
+    "id": "apt34",
     "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L7블록, 꽃나루마을 24단지)",
     "location": "",
     "region": "세종",
@@ -510,7 +525,7 @@
     "type84": null
   },
   {
-    "id": "apt34",
+    "id": "apt35",
     "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L6블록, 꽃나루마을 16단지)",
     "location": "",
     "region": "세종",
@@ -525,7 +540,7 @@
     "type84": null
   },
   {
-    "id": "apt35",
+    "id": "apt36",
     "name": "병점복합타운 주복1블록 공공분양",
     "location": "",
     "region": "경기",
@@ -540,7 +555,7 @@
     "type84": null
   },
   {
-    "id": "apt36",
+    "id": "apt37",
     "name": "사천선인지구 S4블록(한림풀에버)",
     "location": "",
     "region": "경남",
@@ -555,7 +570,7 @@
     "type84": null
   },
   {
-    "id": "apt37",
+    "id": "apt38",
     "name": "고창 데시앙 2블록(공공분양)",
     "location": "",
     "region": "전북",
@@ -570,7 +585,7 @@
     "type84": null
   },
   {
-    "id": "apt38",
+    "id": "apt39",
     "name": "고창 데시앙 3블록(공공분양)",
     "location": "",
     "region": "전북",
@@ -585,7 +600,7 @@
     "type84": null
   },
   {
-    "id": "apt39",
+    "id": "apt40",
     "name": "고창 데시앙 2블록(민영)",
     "location": "",
     "region": "전북",
@@ -600,7 +615,7 @@
     "type84": null
   },
   {
-    "id": "apt40",
+    "id": "apt41",
     "name": "소사 휴먼빌",
     "location": "",
     "region": "경기",
@@ -615,7 +630,7 @@
     "type84": null
   },
   {
-    "id": "apt41",
+    "id": "apt42",
     "name": "두산위브 시그니처 광양",
     "location": "",
     "region": "전남",
@@ -630,7 +645,7 @@
     "type84": null
   },
   {
-    "id": "apt42",
+    "id": "apt43",
     "name": "연산역 수자인 센트리오",
     "location": "",
     "region": "부산",
@@ -645,7 +660,7 @@
     "type84": null
   },
   {
-    "id": "apt43",
+    "id": "apt44",
     "name": "고양 한신더휴 퍼스트원",
     "location": "",
     "region": "경기",
@@ -660,7 +675,7 @@
     "type84": null
   },
   {
-    "id": "apt44",
+    "id": "apt45",
     "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
     "location": "",
     "region": "경기",
@@ -675,7 +690,7 @@
     "type84": null
   },
   {
-    "id": "apt45",
+    "id": "apt46",
     "name": "더샵 천안라크원",
     "location": "",
     "region": "충남",
@@ -690,7 +705,7 @@
     "type84": null
   },
   {
-    "id": "apt46",
+    "id": "apt47",
     "name": "두산위브 트레지움 익산",
     "location": "",
     "region": "전북",
@@ -705,7 +720,7 @@
     "type84": null
   },
   {
-    "id": "apt47",
+    "id": "apt48",
     "name": "구미 파크원 데시앙",
     "location": "",
     "region": "경북",
@@ -720,7 +735,7 @@
     "type84": null
   },
   {
-    "id": "apt48",
+    "id": "apt49",
     "name": "호반써밋 초량",
     "location": "",
     "region": "부산",
@@ -730,21 +745,6 @@
     "winnerDate": "20261201",
     "moveInDate": "",
     "constructor": "(주)호반건설",
-    "status": "예정",
-    "type59": null,
-    "type84": null
-  },
-  {
-    "id": "apt49",
-    "name": "더샵 트리센트(조합원 자격상실 세대분)",
-    "location": "",
-    "region": "부산",
-    "supplyCount": "",
-    "recruitDate": "20261123",
-    "recruitEndDate": "20261125",
-    "winnerDate": "20261201",
-    "moveInDate": "",
-    "constructor": "(주)포스코이앤씨",
     "status": "예정",
     "type59": null,
     "type84": null
